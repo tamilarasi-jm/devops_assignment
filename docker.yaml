@@ -15,6 +15,7 @@ spec:
       containers:
       - name: resume-container
         image: your-dockerhub-username/resume-app
+        imagePullPolicy: Never
         ports:
         - containerPort: 80
 
